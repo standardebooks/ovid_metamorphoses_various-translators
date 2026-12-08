@@ -46,6 +46,8 @@
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008107713</meta>
 		<meta property="schema:genre">Poetry</meta>
+		<meta id="collection-1" property="belongs-to-collection">Bokklubben World Library</meta>
+		<meta property="collection-type" refines="#collection-1">set</meta>
 		<meta property="schema:abstract">A collection of Greek and Roman myths that involve various forms of transformation.</meta>
 		<dc:description>
 			&lt;p&gt;&lt;a href="https://standardebooks.org/ebooks/ovid"&gt;Ovid’s&lt;/a&gt; &lt;i&gt;Metamorphoses&lt;/i&gt; is an epic poem written in Latin, composed of fifteen books, which explores the theme of transformation and change. The narrative follows a chronological order, beginning with the world’s creation and ending with the reign of Julius Caesar. Ovid retells traditional Greek and Roman myths, focusing on the transformations of gods, heroes, and mortals as they undergo physical, emotional, and psychological changes that reflect the complexities of the human experience. Some of the most famous stories in the &lt;i&gt;Metamorphoses&lt;/i&gt; include the tales of Apollo and Daphne, Pyramus and Thisbe, Narcissus and Echo, and the fall of Icarus.&lt;/p&gt;
